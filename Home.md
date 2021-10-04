@@ -14,8 +14,10 @@ Tripper planner support to list all existing plans and user can choose one to lo
 ## 4. Generate summary.
 If any weather records shown in the table, cloud is great than 90 or temperature is below 10 degree, summary information will pop out after clicking the button.
 
+
 5. Reset.
 Reset button support to clear all the input filed and table.
 
 # What to improve
-1.Pagination: After user querying several cities, weather records are getting more. It's better to support pagination.
+* 1. Pagination: After user querying several cities, weather records are getting more. It's better to support pagination.
+* 2. Support plan modification and deletion.
