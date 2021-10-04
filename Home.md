@@ -19,8 +19,8 @@ If any weather records shown in the table, cloud is great than 90 or temperature
 Reset button support to clear all the input filed and table.
 
 # How to start
-yarn
-yarn start
+1. yarn
+2. yarn start
 
 # What to improve
 * 1. Pagination: After user querying several cities, weather records are getting more. It's better to support pagination.
