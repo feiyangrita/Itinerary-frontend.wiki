@@ -16,3 +16,6 @@ If any weather records shown in the table, cloud is great than 90 or temperature
 
 5. Reset.
 Reset button support to clear all the input filed and table.
+
+# What to improve
+1.Pagination: After user querying several cities, weather records are getting more. It's better to support pagination.
